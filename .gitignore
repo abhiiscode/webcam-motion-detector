@@ -1,7 +1,20 @@
+# Streamlit secrets - never push to GitHub
 .streamlit/
+
+# Python cache
 __pycache__/
 *.pyc
+
+# Virtual environments
 venv/
+env/
+.venv/
+
+# Captured motion images - temporary local files
 images/
 *.png
 *.jpg
+
+# IDE files
+.idea/
+.vscode/
