@@ -1,10 +1,7 @@
 .streamlit/
-.env
 __pycache__/
 *.pyc
 venv/
-env/
-.venv/
 images/
 *.png
 *.jpg
